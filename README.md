@@ -8,11 +8,10 @@ A chunky 8-bit stage and turntable player for your own audio files, in plain HTM
 
 There are two pages: `index.html` (the stage and turntable) and `vinyl-8bit.html` (a vinyl record player).
 
-<!-- live-links -->
-**Live:** [gitguy268.github.io/8bit-player](https://gitguy268.github.io/8bit-player/) · [8bit-player.vercel.app](https://8bit-player.vercel.app)
-<!-- /live-links -->
+![8bit-player with three chiptune tracks on the stage select screen](docs/screenshot.jpg)
 
-<!-- run-steps:start -->
+**Live:** [gitguy268.github.io/8bit-player](https://gitguy268.github.io/8bit-player/) · [8bit-player.vercel.app](https://8bit-player.vercel.app)
+
 ## Run it locally, step by step
 
 1. **Get the code:**
@@ -23,7 +22,6 @@ There are two pages: `index.html` (the stage and turntable) and `vinyl-8bit.html
    ```
 
 2. **Open `index.html`** by double-clicking it. There is nothing to install or build.
-<!-- run-steps:end -->
 
 ## Play albums from Vinyl Shelf
 
